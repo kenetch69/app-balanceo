@@ -1,0 +1,71 @@
+{
+  "@@locale": "en",
+  "appTitle": "Balancer",
+  "@appTitle": {
+    "description": "Application title"
+  },
+  "username": "Username",
+  "@username": {
+    "description": "Username field label"
+  },
+  "password": "Password",
+  "@password": {
+    "description": "Password field label"
+  },
+  "login": "Login",
+  "@login": {
+    "description": "Login button text"
+  },
+  "loggingIn": "Logging in...",
+  "@loggingIn": {
+    "description": "Login button text during process"
+  },
+  "forgotPassword": "Forgot your password?",
+  "@forgotPassword": {
+    "description": "Forgot password link"
+  },
+  "usernameRequired": "Enter your username",
+  "@usernameRequired": {
+    "description": "Username validation message"
+  },
+  "passwordRequired": "Enter your password",
+  "@passwordRequired": {
+    "description": "Password validation message"
+  },
+  "invalidCredentials": "Invalid username or password",
+  "@invalidCredentials": {
+    "description": "Invalid credentials error"
+  },
+  "connectionError": "Connection error. Please try again.",
+  "@connectionError": {
+    "description": "Connection error message"
+  },
+  "appSubtitle": "Equation Balancer",
+  "@appSubtitle": {
+    "description": "Application subtitle on login screen"
+  },
+  "networkError": "Cannot connect to server",
+  "@networkError": {
+    "description": "Network connection error"
+  },
+  "validationError": "Data format error",
+  "@validationError": {
+    "description": "Data validation error"
+  },
+  "accessDenied": "Access denied",
+  "@accessDenied": {
+    "description": "Access denied error"
+  },
+  "resourceNotFound": "Resource not found",
+  "@resourceNotFound": {
+    "description": "Resource not found error"
+  },
+  "serverError": "Internal server error",
+  "@serverError": {
+    "description": "Internal server error"
+  },
+  "unexpectedError": "Unexpected error",
+  "@unexpectedError": {
+    "description": "Unexpected error"
+  }
+}

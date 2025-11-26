@@ -1,0 +1,71 @@
+{
+  "@@locale": "es",
+  "appTitle": "Balanceador",
+  "@appTitle": {
+    "description": "Título de la aplicación"
+  },
+  "username": "Usuario",
+  "@username": {
+    "description": "Etiqueta del campo usuario"
+  },
+  "password": "Contraseña",
+  "@password": {
+    "description": "Etiqueta del campo contraseña"
+  },
+  "login": "Ingresar",
+  "@login": {
+    "description": "Texto del botón de login"
+  },
+  "loggingIn": "Ingresando...",
+  "@loggingIn": {
+    "description": "Texto del botón durante el proceso de login"
+  },
+  "forgotPassword": "¿Olvidaste tu contraseña?",
+  "@forgotPassword": {
+    "description": "Enlace para recuperar contraseña"
+  },
+  "usernameRequired": "Ingresa tu usuario",
+  "@usernameRequired": {
+    "description": "Mensaje de validación para campo usuario"
+  },
+  "passwordRequired": "Ingresa tu contraseña",
+  "@passwordRequired": {
+    "description": "Mensaje de validación para campo contraseña"
+  },
+  "invalidCredentials": "Usuario o contraseña incorrectos",
+  "@invalidCredentials": {
+    "description": "Error de credenciales inválidas"
+  },
+  "connectionError": "Error de conexión. Intenta nuevamente.",
+  "@connectionError": {
+    "description": "Error de conexión"
+  },
+  "appSubtitle": "Balanceo de Ecuaciones",
+  "@appSubtitle": {
+    "description": "Subtítulo de la aplicación en pantalla de login"
+  },
+  "networkError": "No se puede conectar al servidor",
+  "@networkError": {
+    "description": "Error de conexión de red"
+  },
+  "validationError": "Error en el formato de datos",
+  "@validationError": {
+    "description": "Error de validación de datos"
+  },
+  "accessDenied": "Acceso denegado",
+  "@accessDenied": {
+    "description": "Error de acceso denegado"
+  },
+  "resourceNotFound": "Recurso no encontrado",
+  "@resourceNotFound": {
+    "description": "Error de recurso no encontrado"
+  },
+  "serverError": "Error interno del servidor",
+  "@serverError": {
+    "description": "Error interno del servidor"
+  },
+  "unexpectedError": "Error inesperado",
+  "@unexpectedError": {
+    "description": "Error inesperado"
+  }
+}
